@@ -1,0 +1,11 @@
+{
+    "idf.currentSetup": "C:\\Users\\Hp\\esp\\v5.4.3\\esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32-wrover-kit-3.3v.cfg"
+    ],
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32"
+    },
+    "idf.flashType": "UART",
+    "idf.portWin": "COM3"
+}
